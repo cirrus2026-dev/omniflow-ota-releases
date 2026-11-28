@@ -1,11 +1,11 @@
 {
   "product": "OmniFlow Standalone",
-  "version": "9.2.2",
+  "version": "9.2.3",
   "channel": "stable",
   "releaseDate": "2026-11-29",
   "changelog": [
-    "OmniFlow v9.2.2: Pricing Cards & Upgrade Request Flow (Supabase + LINE OA), Resizable Cross-Profile Chat, Bot Simulator & Universal Auth UX"
+    "OmniFlow v9.2.3: Unified All-in-One Settings Hub (12 Tabs, Single Settings Button), Auto-OTA Red Badge Dot & Windows Native Update Notification"
   ],
-  "patchUrl": "https://raw.githubusercontent.com/cirrus2026-dev/omniflow-ota-releases/main/patches/omniflow-patch-v9.2.2.zip",
-  "sha256": "02c2bc02e6fb4a1b7047648994200ef10e5c5c99a21832a65d293950b470387a"
+  "patchUrl": "https://raw.githubusercontent.com/cirrus2026-dev/omniflow-ota-releases/main/patches/omniflow-patch-v9.2.3.zip",
+  "sha256": "69130ec683cc3f58a319508d1a2664c83f530a0ad91ea62cc2bbeaabe612f0c9"
 }
