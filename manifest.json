@@ -1,11 +1,13 @@
 {
   "product": "OmniFlow Standalone",
-  "version": "9.2.8",
+  "version": "9.2.9",
   "channel": "stable",
-  "releaseDate": "2026-11-30",
+  "releaseDate": "2026-11-29",
   "changelog": [
-    "OmniFlow Standalone v9.2.8 baseline (no pending OTA updates)"
+    "Inline channel icons strip in settings",
+    "Unlimited AI Chat & 25% yearly discount pricing tiers",
+    "Fix /api/v2/multishop/shops owner role mapping"
   ],
-  "patchUrl": "",
-  "sha256": ""
+  "patchUrl": "https://raw.githubusercontent.com/cirrus2026-dev/omniflow-ota-releases/main/patches/omniflow-patch-v9.2.9.zip",
+  "sha256": "e5843ec02dd9f41af7aaf306c37f0b8e4583b905f17ae2c2f8c5d00c9e941e6c"
 }
