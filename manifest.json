@@ -1,11 +1,11 @@
 {
   "product": "OmniFlow Standalone",
-  "version": "9.2.5",
+  "version": "9.2.6",
   "channel": "stable",
   "releaseDate": "2026-11-29",
   "changelog": [
-    "Protected Build (esbuild + Obfuscation + Ed25519 Anti-Tamper Seal)"
+    "ปุ่มแจ้งซ่อม & ติดต่อสั่งพัฒนาเพิ่มเติม (Bug Report & Custom Dev Popup) + Protected Build v9.2.6"
   ],
-  "patchUrl": "https://raw.githubusercontent.com/cirrus2026-dev/omniflow-ota-releases/main/patches/omniflow-patch-v9.2.5.zip",
-  "sha256": "15188031d929146a730394ceb2e160724b18ead39b6509b51e76373466bc4faf"
+  "patchUrl": "https://raw.githubusercontent.com/cirrus2026-dev/omniflow-ota-releases/main/patches/omniflow-patch-v9.2.6.zip",
+  "sha256": "abdcb1b4be382248479c76fb10fcb80c6ea633a8bd1bdd71c5d6bafe061aa4f3"
 }
