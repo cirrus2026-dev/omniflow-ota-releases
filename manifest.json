@@ -2,10 +2,10 @@
   "product": "OmniFlow Standalone",
   "version": "9.2.8",
   "channel": "stable",
-  "releaseDate": "2026-11-29",
+  "releaseDate": "2026-11-30",
   "changelog": [
-    "Code-Reviewed v9.2.8 (Ed25519 Seal + Bug Report + Trial Expiry + 1-Click Launcher)"
+    "OmniFlow Standalone v9.2.8 baseline (no pending OTA updates)"
   ],
-  "patchUrl": "https://raw.githubusercontent.com/cirrus2026-dev/omniflow-ota-releases/main/patches/omniflow-patch-v9.2.8.zip",
-  "sha256": "0a8205dad8b12a021d5c4d2c1ba9a149c2b422bca941755eb39ff5c29c575798"
+  "patchUrl": "",
+  "sha256": ""
 }
