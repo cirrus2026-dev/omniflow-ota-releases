@@ -1,11 +1,11 @@
 {
   "product": "OmniFlow Standalone",
-  "version": "9.2.3",
+  "version": "9.2.5",
   "channel": "stable",
-  "releaseDate": "2026-11-28",
+  "releaseDate": "2026-11-29",
   "changelog": [
-    "OmniFlow Standalone v9.2.3 baseline (awaiting v9.2.5 clean OTA)"
+    "Protected Build (esbuild + Obfuscation + Ed25519 Anti-Tamper Seal)"
   ],
-  "patchUrl": "",
-  "sha256": ""
+  "patchUrl": "https://raw.githubusercontent.com/cirrus2026-dev/omniflow-ota-releases/main/patches/omniflow-patch-v9.2.5.zip",
+  "sha256": "15188031d929146a730394ceb2e160724b18ead39b6509b51e76373466bc4faf"
 }
