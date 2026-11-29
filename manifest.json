@@ -1,11 +1,11 @@
 {
   "product": "OmniFlow Standalone",
-  "version": "9.2.6",
+  "version": "9.2.7",
   "channel": "stable",
   "releaseDate": "2026-11-29",
   "changelog": [
-    "ปุ่มแจ้งซ่อม & ติดต่อสั่งพัฒนาเพิ่มเติม (Bug Report & Custom Dev Popup) + Protected Build v9.2.6"
+    "ระบบตัดสิทธิ์อัตโนมัติเมื่อหมดอายุทดลอง 180 วัน + ปุ่มแจ้งซ่อม/พัฒนาเพิ่ม + Protected Build v9.2.7"
   ],
-  "patchUrl": "https://raw.githubusercontent.com/cirrus2026-dev/omniflow-ota-releases/main/patches/omniflow-patch-v9.2.6.zip",
-  "sha256": "abdcb1b4be382248479c76fb10fcb80c6ea633a8bd1bdd71c5d6bafe061aa4f3"
+  "patchUrl": "https://raw.githubusercontent.com/cirrus2026-dev/omniflow-ota-releases/main/patches/omniflow-patch-v9.2.7.zip",
+  "sha256": "9020c41ef376f49ee7fb657a58ef9e12617a77776368fd39d53fcc1ce4a6b38b"
 }
