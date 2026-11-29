@@ -1,0 +1,12 @@
+{
+  "product": "OmniFlow Standalone",
+  "version": "9.2.4",
+  "channel": "stable",
+  "releaseDate": "2026-11-29",
+  "changelog": [
+    "Global Cloud-First Auth (Supabase REST + scrypt/SHA-256 multi-hash + auto-promote)",
+    "Labeled Catalog Wholesale Promo UI"
+  ],
+  "patchUrl": "https://raw.githubusercontent.com/cirrus2026-dev/omniflow-ota-releases/main/patches/omniflow-patch-v9.2.4.zip",
+  "sha256": "0d2ad1aeb1e678a9c37b7d33f8c3239b807fb8702963d95fb8951def3a1b7b3c"
+}
