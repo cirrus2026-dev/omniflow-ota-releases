@@ -4,8 +4,8 @@
   "channel": "stable",
   "releaseDate": "2026-11-29",
   "changelog": [
-    "Zero-Config Out-of-the-Box + CRLF-safe Ed25519 Seal v9.2.8"
+    "Code-Reviewed v9.2.8 (Ed25519 Seal + Bug Report + Trial Expiry + 1-Click Launcher)"
   ],
   "patchUrl": "https://raw.githubusercontent.com/cirrus2026-dev/omniflow-ota-releases/main/patches/omniflow-patch-v9.2.8.zip",
-  "sha256": "5fa5ec1b11778ee5d947b6f21c41a12c0a31214f94179c65488f9d779207a310"
+  "sha256": "0a8205dad8b12a021d5c4d2c1ba9a149c2b422bca941755eb39ff5c29c575798"
 }
