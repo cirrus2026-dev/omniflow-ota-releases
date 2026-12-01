@@ -3,4 +3,5 @@
 Public OTA release manifest & checksummed patch bundles for OmniFlow Standalone.
 
 - Manifest: `https://raw.githubusercontent.com/cirrus2026-dev/omniflow-ota-releases/main/manifest.json`
-- Latest Version: `v1.0.1`
+- Latest Version: `v1.0.3`
+- Min Supported Version: `v1.0.3`

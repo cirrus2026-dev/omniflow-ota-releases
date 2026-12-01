@@ -1,13 +1,14 @@
 {
   "product": "OmniFlow Standalone",
-  "version": "1.0.2",
+  "version": "1.0.3",
+  "minSupportedVersion": "1.0.3",
   "channel": "stable",
-  "releaseDate": "2026-11-29",
+  "releaseDate": "2026-12-01",
   "changelog": [
-    "OmniFlow Standalone v1.0.2",
-    "Beta Tester 180d framing (from standard 14d)",
-    "Enterprise price label alignment (5,990 THB/mo)"
+    "Security Hardening Batch 1-2 (Production Fail-Closed, Strict Secrets, WeakMap DB Transactions)",
+    "Fix blank channel secret wipe on Save",
+    "Force Update Gate v1.0.3"
   ],
-  "patchUrl": "https://raw.githubusercontent.com/cirrus2026-dev/omniflow-ota-releases/main/patches/omniflow-patch-v1.0.2.zip",
-  "sha256": "fadc644ee12ee0f97730ccab1c22644a9d2c94e0322db224a45a398a94ff3089"
+  "patchUrl": "https://raw.githubusercontent.com/cirrus2026-dev/omniflow-ota-releases/main/patches/omniflow-patch-v1.0.3.zip",
+  "sha256": "48ed824d17c4336bd8c50d7ab98b1ec6f9395998e27204c5e29202abf6507327"
 }
