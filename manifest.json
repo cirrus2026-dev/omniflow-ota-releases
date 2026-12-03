@@ -1,15 +1,14 @@
 {
   "product": "OmniFlow Standalone",
-  "version": "1.0.5",
-  "minSupportedVersion": "1.0.5",
+  "version": "1.0.6",
+  "minSupportedVersion": "1.0.6",
   "channel": "stable",
   "releaseDate": "2026-12-03",
   "changelog": [
-    "Clean 4-card default dashboard + borderless chat images + 4-way Thai Flow Builder",
-    "Unified Topbar all-mask layout + clean sidebar navigation + theme-aware help popovers",
-    "Theme-aware pricing cards + 180d live countdown + 50/25/15 step-down promo + 14d expiry popup",
-    "Thai Accounting 3-provider live connector + closed-sale bot pause + collapsed webhook URLs"
+    "Silent background Windows Auto-Start helper (no black CMD window)",
+    "All v1.0.5 features: Topbar all-mask layout, theme-aware pricing + 180d countdown + 50/25/15 promo + 14d popup",
+    "4-way Thai Flow Builder, 3-provider Thai accounting, closed-sale bot pause"
   ],
-  "patchUrl": "https://raw.githubusercontent.com/cirrus2026-dev/omniflow-ota-releases/main/patches/omniflow-patch-v1.0.5.zip",
-  "sha256": "8861bfd9e58fd617067c8f7b2baa37d4be95ca2c8707b7b10c220c6d4f2d8a2b"
+  "patchUrl": "https://raw.githubusercontent.com/cirrus2026-dev/omniflow-ota-releases/main/patches/omniflow-patch-v1.0.6.zip",
+  "sha256": "07c55b8a7dbc3bfba4eda06ff96460ea15072b910a7e964df32fc812858aab17"
 }
