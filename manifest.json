@@ -1,13 +1,15 @@
 {
   "product": "OmniFlow Standalone",
   "version": "1.0.8",
-  "minSupportedVersion": "1.0.8",
+  "minSupportedVersion": "",
   "channel": "stable",
   "releaseDate": "2026-12-03",
   "changelog": [
-    "Modularize system storage & local-AI discovery routes",
-    "All v1.0.7 features: preserve signup form, silent launcher, Topbar & pricing updates"
+    "ระบบ PIN ใหม่ 3 จุด (จัดคลังสตอค, บันทึกช่องทางแชท, บัญชีและความปลอดภัย)",
+    "เลิกสุ่ม PIN ตั้งต้น เข้าไอดีครั้งแรกใช้งานได้ทันทีไม่ถาม PIN",
+    "ซ่อนหน้าต่างดำตอนเปิดโปรแกรม Start-OmniFlow.bat",
+    "รวมเลขเวอร์ชันให้ตรงกันทุกหน้า (แก้ค้าง v1.0.0) และเก็บกวาดข้อความเก่า"
   ],
   "patchUrl": "https://raw.githubusercontent.com/cirrus2026-dev/omniflow-ota-releases/main/patches/omniflow-patch-v1.0.8.zip",
-  "sha256": "079a864a27f6b62ebd0c293a22d6bf821cccd65bc692c3b227cad4174ffea1a6"
+  "sha256": "ab49ce45d1743eed9e4d8240934888bc3cfb5ac6ec0426517e814b495757af6a"
 }
