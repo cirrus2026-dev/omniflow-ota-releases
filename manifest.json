@@ -1,14 +1,15 @@
 {
   "product": "OmniFlow Standalone",
-  "version": "1.0.9",
-  "minSupportedVersion": "1.0.9",
+  "version": "1.0.10",
+  "minSupportedVersion": "",
   "channel": "stable",
   "releaseDate": "2026-12-04",
   "changelog": [
-    "Fix new-subscriber workspace isolation",
-    "Default locked 1+3 dashboard layout and light theme with bundled wallpaper",
-    "Fix 4 light-mode contrast surfaces and dynamic 20-theme accents"
+    "ระบบแจ้งซ่อมส่งเข้าอีเมลอัตโนมัติ (Web3Forms)",
+    "ปรับปรุง PIN 3 จุดและความปลอดภัยสิทธิ์พนักงาน",
+    "แยกร้านสาขา 2 และบรอดแคสต์ขาด 100%",
+    "เปิดโปรแกรมเงียบไร้หน้าต่างดำ"
   ],
-  "patchUrl": "https://raw.githubusercontent.com/cirrus2026-dev/omniflow-ota-releases/main/patches/omniflow-patch-v1.0.9.zip",
-  "sha256": "9b9b69f588a6dac15684d9e9c646d983edf97b30bb31fbca65dc6475962098b8"
+  "patchUrl": "https://raw.githubusercontent.com/cirrus2026-dev/omniflow-ota-releases/main/patches/omniflow-patch-v1.0.10.zip",
+  "sha256": "839c6b34ec1a4d8a2edca3486ad27ca0a47271fdbe9b386be1b9defc73a4c074"
 }
